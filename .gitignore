@@ -5,7 +5,6 @@
 __pycache__/
 local_settings.py
 db.sqlite3
-media
 *.sqlite3
 
 # Environment
@@ -13,6 +12,9 @@ media
 venv/
 env/
 ENV/
+
+# Static & Media (generados en producción)
+staticfiles/
 
 # OS
 .DS_Store
