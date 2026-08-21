@@ -1,12 +1,7 @@
-venv/
-env/
-__pycache__/
-*.pyc
-*.pyo
-*.sqlite3
-.env
+node_modules/
+.next/
 .git/
 .gitignore
 *.md
-media/
-staticfiles/
+.env
+.env.local
